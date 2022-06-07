@@ -8,5 +8,7 @@ data location : /home/dzzp/data
 
 conda virtualenv : /home/dzzp/envs
 
+To activate : conda activate /home/dzzp/envs
+
 
 
