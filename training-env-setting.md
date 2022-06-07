@@ -8,6 +8,9 @@ data location : /home/dzzp/data
 
 conda virtualenv : /home/dzzp/envs
 
+===================================================
+You have to activate conda before run python code 
+===================================================
 To activate : conda activate /home/dzzp/envs
 
 
