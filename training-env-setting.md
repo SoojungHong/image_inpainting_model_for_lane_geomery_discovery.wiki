@@ -18,4 +18,9 @@ To activate : conda activate /home/dzzp/envs
 scp -P 1919 dzzp@copyland.iptime.org:/home/dzzp/envs/image_inpainting_model_for_lane_geomery_discovery/result/phase_3/step80000.png .
 
 
+### Predict (inference) 
+
+python predict.py ./result/phase_3/model_cn_step90000 ./result/config.json test.png test_result.png
+
+
 
