@@ -13,4 +13,9 @@ conda virtualenv : /home/dzzp/envs
 To activate : conda activate /home/dzzp/envs
 
 
+### file transfer 
+
+scp -P 1919 dzzp@copyland.iptime.org:/home/dzzp/envs/image_inpainting_model_for_lane_geomery_discovery/result/phase_3/step80000.png .
+
+
 
