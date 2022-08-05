@@ -9,3 +9,8 @@ FYI :  black background 에 white road shape 으로 데이터 생성
 ### train for experiment of 8 dilated convolution layers 
 
 python train_with_various_loss.py /home/dzzp/data_split_black ./result_8_dilated
+
+
+## 마스크를 아주 작은 사이즈로 고정시키고, 마스크의 개수를 많이 생성하라. 
+
+python train_with_various_loss.py /home/dzzp/data_split_black ./result_many_masks
