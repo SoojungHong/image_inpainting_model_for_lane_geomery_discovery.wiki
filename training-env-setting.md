@@ -23,4 +23,11 @@ scp -P 1919 dzzp@copyland.iptime.org:/home/dzzp/envs/image_inpainting_model_for_
 python predict.py ./result/phase_3/model_cn_step90000 ./result/config.json test.png test_result.png
 
 
+### Predict all files in directory 
+
+1. first enable the code for predicting all files (disable the code for single file prediction)
+
+python predict.py ./result_8_dilated/phase_3/model_cn_step90000 ./result_8_dilated/config.json test.png test_result.png
+
+
 
