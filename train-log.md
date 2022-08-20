@@ -14,3 +14,11 @@ python train_with_various_loss.py /home/dzzp/data_split_black ./result_8_dilated
 ### 마스크를 아주 작은 사이즈로 고정시키고, 마스크의 개수를 많이 생성하라. 
 
 python train_with_various_loss.py /home/dzzp/data_split_black ./result_many_masks
+
+
+
+### Predict all files in directory
+
+    first enable the code for predicting all files (disable the code for single file prediction)
+
+    python predict.py ./result_8_dilated/phase_3/model_cn_step90000 ./result_8_dilated/config.json test.png test_result.png
