@@ -17,6 +17,10 @@ python train_with_various_loss.py /home/dzzp/data_split_black ./result_8_dilated
 python train_with_various_loss.py /home/dzzp/data_split_black ./result_20_small_masks
 
 
+## Mask size 15x15 and invert the mask color to make more visible
+python train_with_various_loss.py /home/dzzp/data_split_black ./result_15by15_bright_masks 
+
+
 
 ### Predict all files in directory
 
