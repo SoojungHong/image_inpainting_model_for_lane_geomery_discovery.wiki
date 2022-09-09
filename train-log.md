@@ -39,3 +39,7 @@ crop original image to 9 images (size of 500 x 500), then resize to 256 x 256
 
 Therefore, original train image number is 1108 images, new train image number is 9972 images.
 
+Test images # : original 49, crop_resized image # : 441
+
+val images # : 14, crop_resized images # : 126  
+
