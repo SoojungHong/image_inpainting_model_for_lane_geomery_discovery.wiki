@@ -37,3 +37,5 @@ MASS data original size 1500 x 1500
 
 crop original image to 9 images (size of 500 x 500), then resize to 256 x 256
 
+Therefore, original train image number is 1108 images, new train image number is 9972 images.
+
