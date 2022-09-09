@@ -30,6 +30,10 @@ python train_with_various_loss.py /home/dzzp/data_split_black ./result_5by5_brig
 
 
 ### MASS image crop and resize
+
 date : Sep 9 2022
+
 MASS data original size 1500 x 1500
+
 crop original image to 9 images (size of 500 x 500), then resize to 256 x 256
+
