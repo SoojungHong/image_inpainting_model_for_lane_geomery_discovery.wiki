@@ -27,3 +27,9 @@ python train_with_various_loss.py /home/dzzp/data_split_black ./result_5by5_brig
     first enable the code for predicting all files (disable the code for single file prediction)
 
     python predict.py ./result_8_dilated/phase_3/model_cn_step90000 ./result_8_dilated/config.json test.png test_result.png
+
+
+### MASS image crop and resize
+date : Sep 9 2022
+MASS data original size 1500 x 1500
+crop original image to 9 images (size of 500 x 500), then resize to 256 x 256
