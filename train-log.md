@@ -44,6 +44,10 @@ Test images # : original 49, crop_resized image # : 441
 val images # : 14, crop_resized images # : 126  
 
 
+### data 
+/home/dzzp/MASS_crop_resize_data
+
+
 ### original GLCIC 
 training start : sep 9 , training end : sep 11 (took 3 days) 
-training result : result_vanilla_mass_sep9
+training result : ./result_vanilla_mass_sep9
