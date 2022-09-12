@@ -51,3 +51,7 @@ val images # : 14, crop_resized images # : 126
 ### original GLCIC 
 training start : sep 9 , training end : sep 11 (took 3 days) 
 training result : ./result_vanilla_mass_sep9
+
+
+### TODO 
+Set the mask size with fixed size as 48,  the min size of mask 
