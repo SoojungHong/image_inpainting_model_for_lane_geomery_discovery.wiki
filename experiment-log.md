@@ -5,3 +5,7 @@ phase 2 | train loss: 0.00000: 100%|███████████| 10000/100
 phase 3 | train loss (cd): 0.00000 (cn): 0.02363: 100%|██████████████████| 40000/40000 [9:05:45<00:00,  1.22it/s]
 
 train command :  python train.py /home/shong/mass_data/ ./result_vanilla_oct_16
+
+
+### experiment 2 : increased architecture
+increased dilated convolution layer (TODO - check other thorough architecture) 
