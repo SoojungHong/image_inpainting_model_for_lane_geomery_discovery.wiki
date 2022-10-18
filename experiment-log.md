@@ -19,3 +19,5 @@ the architecture : class CompletionNetwork_ModifiedDilation(nn.Module)
 phase 1 | train loss: 0.00429: 100%|█████████████████████████████| 90000/90000 [8:42:14<00:00,  2.87it/s]
 phase 2 | train loss: 0.00000: 100%|██████████████████████████████| 10000/10000 [38:28<00:00,  4.33it/s]
 phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|███████████████████████████| 90000/90000 [15:12:1
+
+>>>>> avg correctness/completeness/quality :  0.7467664497267329 0.7400378606068082 0.5941775429830848
