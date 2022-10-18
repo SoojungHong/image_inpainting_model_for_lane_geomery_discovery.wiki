@@ -9,4 +9,4 @@ train command :  python train.py /home/shong/mass_data/ ./result_vanilla_oct_16
 
 ### experiment 2 : increased architecture
 increased dilated convolution layer (TODO - check other thorough architecture) 
-the architecture 
+the architecture : class CompletionNetwork_ModifiedDilation(nn.Module) 
