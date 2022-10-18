@@ -9,7 +9,9 @@ train command :  python train.py /home/shong/mass_data/ ./result_vanilla_oct_16
 python predict_all.py ./result_vanilla_oct_16/phase_3/model_cn_step40000 ./result_vanilla_oct_16/config.json /home/shong/mass_data/val/ /home/shong/mass_data/val_out_oct_16/
 
 val_output : mass_data/val_out_oct_16
-avg correctness/completeness/quality :  0.7464702860791831 0.7419921875728696 0.595136804897991
+avg correctness/completeness/quality :  0.7464702860791831 0.7419921875728696 0.595136804897991 (threshold 127)
+>>>>> avg correctness/completeness/quality :  0.7629814594364949 0.7613149485805283 0.6177985518901202
+ (threshold 100) 
 
 
 ### experiment 2 : increased architecture
