@@ -22,5 +22,6 @@ phase 2 | train loss: 0.00000: 100%|██████████████�
 phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|███████████████████████████| 90000/90000 [15:12:1
 
 >>>>> avg correctness/completeness/quality :  0.7469203849808811 0.7432060280280501 0.5962638256770284 (threshold 127) 
+
 >>>>> avg correctness/completeness/quality :  0.7634524469797274 0.7626676128289733 0.6189897295794108 (threshold 100) 
 
