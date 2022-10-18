@@ -25,3 +25,5 @@ phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|████████�
 
 >>>>> avg correctness/completeness/quality :  0.7634524469797274 0.7626676128289733 0.6189897295794108 (threshold 100) 
 
+### experiment 3 : increased dilated convolution layer 
+Architecture : DeepCompletionNetwork
