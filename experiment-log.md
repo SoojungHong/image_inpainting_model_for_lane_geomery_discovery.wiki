@@ -9,9 +9,8 @@ train command :  python train.py /home/shong/mass_data/ ./result_vanilla_oct_16
 python predict_all.py ./result_vanilla_oct_16/phase_3/model_cn_step40000 ./result_vanilla_oct_16/config.json /home/shong/mass_data/val/ /home/shong/mass_data/val_out_oct_16/
 
 val_output : mass_data/val_out_oct_16
->>>>> avg correctness/completeness/quality :  0.747385290513315 0.7419986706925747 0.5958710480276501 (threshold 127)
->>>>> avg correctness/completeness/quality :  0.7629814594364949 0.7613149485805283 0.6177985518901202
- (threshold 100) 
+
+>>>>> avg correctness/completeness/quality :  0.7471981848946789 0.7426427330157314 0.5961279717347743
 
 
 ### experiment 2 : increased architecture
@@ -22,5 +21,4 @@ phase 1 | train loss: 0.00429: 100%|██████████████�
 phase 2 | train loss: 0.00000: 100%|██████████████████████████████| 10000/10000 [38:28<00:00,  4.33it/s]
 phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|███████████████████████████| 90000/90000 [15:12:1
 
->>>>> avg correctness/completeness/quality :  0.747385290513315 0.7419986706925747 0.5958710480276501 (threshold 127)
->>>>> avg correctness/completeness/quality :  0.7625855778321289 0.7617870481820254 0.6179695555048109 (threshold 100)
+>>>>> avg correctness/completeness/quality :  0.7469203849808811 0.7432060280280501 0.5962638256770284
