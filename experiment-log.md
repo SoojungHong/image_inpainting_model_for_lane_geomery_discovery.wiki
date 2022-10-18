@@ -27,3 +27,4 @@ phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|████████�
 
 ### experiment 3 : increased dilated convolution layer 
 Architecture : DeepCompletionNetwork
+command > python train_with_dilated.py ...
