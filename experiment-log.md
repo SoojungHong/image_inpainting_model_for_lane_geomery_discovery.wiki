@@ -39,3 +39,9 @@ s
 >>>>> avg correctness/completeness/quality :  0.7468073646882268 0.7437650433337776 0.5965164887272668 (threshold 127)
 >>>>> avg correctness/completeness/quality :  0.7630749306344682 0.7631226855314998 0.6189873288126886 (threshold 100) 
 >>>>> avg correctness/completeness/quality :  0.7830716606737118 0.7918343898598501 0.6510083156371481 (threshold 50)
+
+
+### experiment 4 : vanilla GLCIC + perceptual loss in Completion Network (in phase 1 and in phase 3) 
+
+python train_with_various_loss.py /home/shong/mass_data/ ./result_oct_20
+
