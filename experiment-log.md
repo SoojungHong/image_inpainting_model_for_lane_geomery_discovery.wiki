@@ -11,6 +11,8 @@ python predict_all.py ./result_vanilla_oct_16/phase_3/model_cn_step40000 ./resul
 val_output : mass_data/val_out_oct_16
 
 >>>>> avg correctness/completeness/quality :  0.7471981848946789 0.7426427330157314 0.5961279717347743
+>>>>> avg correctness/completeness/quality :  0.7637874833300556 0.7618383835489905 0.6187004495185671
+
 
 
 ### experiment 2 : increased architecture
@@ -23,11 +25,9 @@ phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|████████�
 
 >>>>> avg correctness/completeness/quality :  0.7469203849808811 0.7432060280280501 0.5962638256770284 (threshold 127) 
 
->>>>> avg correctness/completeness/quality :  0.7634524469797274 0.7626676128289733 0.6189897295794108 (threshold 100) 
-
 ### experiment 3 : increased dilated convolution layer 
 Architecture : DeepCompletionNetwork
-command > python train_with_dilated.py ...
+command >  python train_with_dilatedconv.py /home/shong/mass_data/ ./result_oct_18
 
 loading dataset... (it may take a few minutes)
 computing mean pixel value of training dataset...: 100%|████████████████| 9972/9972 [00:15<00:00, 661.52it/s]
@@ -35,3 +35,7 @@ phase 1 | train loss: 0.00260: 100%|██████████████�
 phase 2 | train loss: 0.00000: 100%|██████████████████████| 10000/10000 [40:25<00:00,  4.12it/s]
 phase 3 | train loss (cd): 0.02000 (cn): 0.00108: 100%|█████████████████| 90000/90000 [21:53:39<00:00,  1.14it/s]
 s
+
+>>>>> avg correctness/completeness/quality :  0.7468073646882268 0.7437650433337776 0.5965164887272668 (threshold 127)
+>>>>> avg correctness/completeness/quality :  0.7630749306344682 0.7631226855314998 0.6189873288126886 (threshold 100) 
+>>>>> avg correctness/completeness/quality :  0.7830716606737118 0.7918343898598501 0.6510083156371481 (threshold 50)
