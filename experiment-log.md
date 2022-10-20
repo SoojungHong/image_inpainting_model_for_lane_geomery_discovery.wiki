@@ -28,3 +28,10 @@ phase 3 | train loss (cd): 0.00661 (cn): 0.00319: 100%|████████�
 ### experiment 3 : increased dilated convolution layer 
 Architecture : DeepCompletionNetwork
 command > python train_with_dilated.py ...
+
+loading dataset... (it may take a few minutes)
+computing mean pixel value of training dataset...: 100%|████████████████| 9972/9972 [00:15<00:00, 661.52it/s]
+phase 1 | train loss: 0.00260: 100%|██████████████████| 90000/90000 [15:24:01<00:00,  1.62it/s]
+phase 2 | train loss: 0.00000: 100%|██████████████████████| 10000/10000 [40:25<00:00,  4.12it/s]
+phase 3 | train loss (cd): 0.02000 (cn): 0.00108: 100%|█████████████████| 90000/90000 [21:53:39<00:00,  1.14it/s]
+s
