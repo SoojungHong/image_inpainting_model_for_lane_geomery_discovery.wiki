@@ -44,4 +44,4 @@ s
 ### experiment 4 : vanilla GLCIC + perceptual loss in Completion Network (in phase 1 and in phase 3) 
 
 python train_with_various_loss.py /home/shong/mass_data/ ./result_oct_20
-
+ strange result - no clear restoring, takes too long time.
