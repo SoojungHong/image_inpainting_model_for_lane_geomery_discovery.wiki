@@ -45,3 +45,9 @@ s
 
 python train_with_various_loss.py /home/shong/mass_data/ ./result_oct_20
  strange result - no clear restoring, takes too long time.
+--> set wrong parameter in the new loss function for generator 
+
+
+### experiment 5 : Deep dilated network + phase 1 and phase 2 (with new loss) phase 3 keep the same 
+experiment 4 with wrong argument of loss function. Fixed. 
+The output image is cleaner than results of experiment before. 
