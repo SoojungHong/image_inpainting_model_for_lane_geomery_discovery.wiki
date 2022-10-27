@@ -51,3 +51,7 @@ python train_with_various_loss.py /home/shong/mass_data/ ./result_oct_20
 ### experiment 5 : Deep dilated network + phase 1 and phase 2 (with new loss) phase 3 keep the same 
 experiment 4 with wrong argument of loss function. Fixed. 
 The output image is cleaner than results of experiment before. 
+phase 1 | train loss: 0.01146: 100%|████████████████| 90000/90000 [53:09:43<00:00,  2.13s/it]
+phase 2 | train loss: 0.37500: 100%|████████████████| 10000/10000 [37:18<00:00,  4.47it/s]
+phase 3 | train loss (cd): 0.00040 (cn): 0.00488: 100%|██████████████████| 90000/90000 [58:57:45<00:00,  2.36s/it]
+s
