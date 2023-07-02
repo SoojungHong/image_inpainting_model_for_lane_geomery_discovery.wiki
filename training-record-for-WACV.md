@@ -1,1 +1,20 @@
 ### training command 
+
+#### change the python version from pycharm terminal 
+
+Reference :
+
+https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
+step :
+
+$ ls /usr/bin/python* /usr/bin/python /usr/bin/python2 /usr/bin/python2.7 /usr/bin/python3 /usr/bin/python3.4 /usr/bin/python3.4m /usr/bin/python3m
+
+$ python --version Python 2.7.8
+
+alias python='/usr/bin/python3.4'
+
+$ . ~/.bashrc
+
+$ python --version Python 3.4.2
+
+
