@@ -15,6 +15,13 @@ alias python='/usr/bin/python3.4'
 
 $ . ~/.bashrc
 
+
+#### fix error : AttributeError: module 'torch.nn' has no attribute 'SiLU'
+
+upgrade torch verion by command below.
+pip install --upgrade torch torchvision
+
+
 $ python --version Python 3.4.2
 
 
