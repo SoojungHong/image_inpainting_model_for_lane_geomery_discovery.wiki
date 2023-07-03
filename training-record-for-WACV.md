@@ -42,3 +42,7 @@ git clone https://github.com/mpi4py/mpi4py.git ./mpi4py.git
 cd mpi4py.git
 python setup.py build --mpicc=/opt/openmpi/bin/mpicc
 python setup.py install
+
+***
+
+how to check nvidia driver status --> dkms status nvidia
