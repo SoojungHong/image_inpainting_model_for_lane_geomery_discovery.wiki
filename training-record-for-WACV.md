@@ -25,3 +25,14 @@ upgrade torch version by command below. Both torch and torchvision version shoul
 
 pip install --upgrade torch torchvision
 
+
+***
+How to import python code in other directory 
+
+    # some_file.py
+    import sys
+    # caution: path[0] is reserved for script path (or '' in REPL)
+    sys.path.insert(1, '/path/to/application/app/folder')
+
+    import file
+
