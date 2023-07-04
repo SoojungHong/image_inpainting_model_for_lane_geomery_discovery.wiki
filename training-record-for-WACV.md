@@ -51,3 +51,7 @@ how to check nvidia driver status --> dkms status nvidia
 
 https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf
 
+***
+ Problem updating ubuntu (unmet dependencies + mismatch on package) 
+
+https://ubuntuforums.org/showthread.php?t=2388026&page=3&p=13761809#post13761809
