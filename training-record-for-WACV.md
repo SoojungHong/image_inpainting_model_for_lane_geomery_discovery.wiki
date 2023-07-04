@@ -46,3 +46,8 @@ python setup.py install
 ***
 
 how to check nvidia driver status --> dkms status nvidia
+
+***
+
+https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf
+
