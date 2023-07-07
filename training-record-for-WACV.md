@@ -64,3 +64,12 @@ train command
 python scripts/image_train.py --data_dir ./sj_dataset --image_size 64 --num_channels 128 --num_res_blocks 3 --diffusion_steps 4000 --noise_schedule linear --lr 1e-4 --batch_size 64 
 
 --> Segmentation fault (core dumped)
+
+
+***
+
+sampling 
+
+MODEL_FLAGS="--image_size 64 --num_channels 128 --num_res_blocks 3"
+DIFFUSION_FLAGS="--diffusion_steps 4000 --noise_schedule linear"
+python scripts/image_sample.py --model_path model1050000.pt --image_size 64 --num_channels 128 --num_res_blocks 3 --diffusion_steps 4000 --noise_schedule linear
