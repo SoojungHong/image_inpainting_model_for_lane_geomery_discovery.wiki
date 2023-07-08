@@ -115,5 +115,10 @@ TRAIN_FLAGS="--lr 3e-4 --batch_size 256"
 
 python scripts/image_train.py --data_dir ./datasets --num_channels 192 --num_res_blocks 2 --learn_sigma True --class_cond True --diffusion_steps 4000 --noise_schedule linear --lr 1e-4 --batch_size 1
 
+***
+
+ python scripts/image_train.py --data_dir ./datasets --num_channels 256 --num_res_blocks 1 --learn_sigma True --class_cond True --diffusion_steps 4000 --noise_schedule linear --lr 1e-4 --batch_size 1
+
+
 
 
